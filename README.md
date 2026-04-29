@@ -1,1 +1,2 @@
 # IoT-Device-Classification
+Developed a machine learning-based IoT device classification system using network traffic analysis and feature engineering (bytes, packets, duration). Applied ADASYN (Adaptive Synthetic Sampling) for class imbalance handling and implemented a Greedy Tree Classifier to achieve high accuracy, precision, recall, and F1-score with interpretable decision rules. Built and deployed a Flask web application enabling real-time prediction, batch processing, and model inference using Python, Pandas, NumPy, and Scikit-learn.
